@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/atlas/dots/things/300-human-emotions/","tags":["source/article"]}
+{"dg-publish":true,"permalink":"/atlas/dots/things/300-human-emotions/","tags":["source/article"],"dg-note-properties":{"up":null,"related":["[[Atlas/Maps/Areas/04. EXPRESSION]]"],"wayfinder":["[[Atlas/Maps/Fields/Psychology]]"],"created":"2024-02-17","collections":["[[DOTS.base#Things|Things]]"],"tags":["source/article"],"rank":4,"anchor":null,"reference":["https://www.berkeleywellbeing.com/list-of-emotions.html"]}}
 ---
 
 
@@ -45,6 +45,7 @@ Here is a list of some of the most common negative emotions:
 - hatred
 - ​jealousy
 
+<iframe allow="autoplay; encrypted-media" class="video-player-container spotlightr" data-playerid="MjA2NTI3MQ==" allowtransparency="true" style="max-width:100%;  border-radius: 15px;"  name="videoPlayerframe" allowfullscreen="true" src="https://NarrativeAV.cdn.spotlightr.com/watch/MjA2NTI3MQ==?float=none-25%" watch-type="" url-params="float=none-25%" frameborder="0" scrolling="no"> </iframe>
 #### Emotions & Definitions (According to Basic / Discrete Emotion Theory)
 
 There are a few theories of emotion that help organize different emotions and help us understand how they relate to each other. The most well-known of these theories is the discrete (or basic) theory of emotion. This was the theory used in the movie Inside Out. The basic premise is that emotions are separate, discrete things and that they are basic because they originate from having to deal with fundamental life tasks like running away from a predator (Ekman, 1999).

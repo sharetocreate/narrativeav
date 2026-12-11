@@ -1,9 +1,9 @@
 ---
-{"dg-publish":true,"permalink":"/atlas/maps/workflows/deprojection-integration-practice/"}
+{"dg-publish":true,"permalink":"/atlas/maps/workflows/deprojection-integration-practice/","dg-note-properties":{"up":["[[Atlas/Maps/Areas/THE PRACTICE]]"],"related":["[[Atlas/Dots/People/@James Low]]"],"wayfinder":["[[Atlas/Maps/Fields/Archetypes]]"],"efforts":["[[Efforts/! THE PRACTICE/03. INTEGRATION/3.4. CURATING/Storyboards/Deprojection 01. Identity _ Isolation]]"],"created":"2024-01-22","collections":["[[MAPS.base#Workflows|Workflows]]"],"tags":[],"WIPstatus":null,"rank":null,"anchor":null,"reference":null}}
 ---
 
 
-<div class="nav-callout"><span></span><details><summary>🗺️ Navigation</summary><div><span>⬆️ </span><strong>Area: </strong><a class="internal-link" data-href="Efforts/AOE/! THE PRACTICE.md" href="Efforts/AOE/! THE PRACTICE.md">! THE PRACTICE.md</a></div><div><span>🗺️ </span><strong>Map: </strong><a class="internal-link" data-href="Atlas/Maps/Archetypes.md" href="Atlas/Maps/Archetypes.md">Archetypes.md</a></div><div><span>🎯 </span><strong>Effort: </strong><a class="internal-link" data-href="Efforts/! THE PRACTICE/03. INTEGRATION/3.4. CURATING/Storyboards/Deprojection 01. Identity &amp; Isolation.md" href="Efforts/! THE PRACTICE/03. INTEGRATION/3.4. CURATING/Storyboards/Deprojection 01. Identity &amp; Isolation.md">Deprojection 01. Identity &amp; Isolation.md</a></div><div><span>↔️ </span><strong>Related: </strong><a class="internal-link" data-href="Atlas/Dots/People/@James Low.md" href="Atlas/Dots/People/@James Low.md">@James Low.md</a></div></details></div>
+<div class="nav-callout"><span></span><details><summary>🗺️ Navigation</summary><div><span>⬆️ </span><strong>Area: </strong><a class="internal-link" data-href="Atlas/Maps/Areas/THE PRACTICE.md" href="Atlas/Maps/Areas/THE PRACTICE.md">THE PRACTICE.md</a></div><div><span>🗺️ </span><strong>Map: </strong><a class="internal-link" data-href="Atlas/Maps/Fields/Archetypes.md" href="Atlas/Maps/Fields/Archetypes.md">Archetypes.md</a></div><div><span>🎯 </span><strong>Effort: </strong><a class="internal-link" data-href="Efforts/! THE PRACTICE/03. INTEGRATION/3.4. CURATING/Storyboards/Deprojection 01. Identity _ Isolation.md" href="Efforts/! THE PRACTICE/03. INTEGRATION/3.4. CURATING/Storyboards/Deprojection 01. Identity _ Isolation.md">Deprojection 01. Identity _ Isolation.md</a></div><div><span>↔️ </span><strong>Related: </strong><a class="internal-link" data-href="Atlas/Dots/People/@James Low.md" href="Atlas/Dots/People/@James Low.md">@James Low.md</a></div></details></div>
 
 # Header
 
@@ -36,5 +36,5 @@
 # DEV LOG
 
 - [[Calendar/Days/2025/2025-05-12\|2025-05-12]] Integrate AI into the process
-	[[Atlas/Maps/Workflows/A Pragmatic Guide to Shadow Work & Discerning Projection\|A Pragmatic Guide to Shadow Work & Discerning Projection]] needs adding
-	Using AI for the different process also needs adding - maybe similar to the [[Atlas/Maps/Workflows/Example of Shadow Projection Work with a family member excluding family members.\|Example of Shadow Projection Work with a family member excluding family members.]]
+	[[Atlas/Maps/Workflows/A Pragmatic Guide to Shadow Work _ Discerning Projection\|A Pragmatic Guide to Shadow Work _ Discerning Projection]] needs adding
+	Using AI for the different process also needs adding - maybe similar to the [[Atlas/Maps/Workflows/Example of Shadow Projection Work with a family member excluding family members\|Example of Shadow Projection Work with a family member excluding family members]]
