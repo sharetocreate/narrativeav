@@ -9,7 +9,11 @@ Fundamentally there are only 7 main emotions shown in the middle of this wheel, 
 
 My intention with this is to use it for both [[Atlas/Maps/Workflows/Deprojection Narrative Workflow\|Deprojection Narrative Workflow]] & the [[Atlas/Maps/Workflows/Deprojection Audio Workflow\|Deprojection Audio Workflow]] essentially choosing an emotion to focus on expressing through AV Composition. 
 
+<iframe allow="autoplay; encrypted-media" class="video-player-container spotlightr" data-playerid="NTI3OA==" allowtransparency="true" style="width:100%; height:auto; aspect-ratio:16/9;"name="videoPlayerframe" allowfullscreen="true" src="https://NarrativeAV.cdn.spotlightr.com/watch/playlist/NTI3OA==" watch-type="playlist/" url-params="" frameborder="0" scrolling="no"> </iframe>
+
 It could be a strong practice for daily [[Atlas/Maps/Areas/04. EXPRESSION\|04. EXPRESSION]] and will be something that the machines can't understand at least for a while. It also provides a good feed for [[Atlas/Maps/Areas/05. TRANSMISSION\|05. TRANSMISSION]] as human emotions are also something that connects us outside of language barriers. We both know what it feels to like to be fearful, and when you look the tertiary level that then connects you more deeply with another as feeling insignificant or worthless is not common for all, neither is feeling persecuted or excluded. 
+
+<iframe allow="autoplay; encrypted-media" class="video-player-container spotlightr" data-playerid="NTI3OA==" allowtransparency="true" style="width:100%; height:auto; aspect-ratio:16/9;" name="videoPlayerframe" allowfullscreen="true" src="https://NarrativeAV.cdn.spotlightr.com/watch/MTE1Mzc2?float=right-25%" watch-type="" url-params="float=right-25%" frameborder="0" scrolling="no"> </iframe>
 
 ![Wheel of Emotions.jpg](/img/user/Xtras/Files/Wheel%20of%20Emotions.jpg)
 or
@@ -44,8 +48,6 @@ Here is a list of some of the most common negative emotions:
 - embarrassment
 - hatred
 - ​jealousy
-
-<iframe allow="autoplay; encrypted-media" class="video-player-container spotlightr" data-playerid="MjA2NTI3MQ==" allowtransparency="true" style="max-width:100%;  border-radius: 15px;"  name="videoPlayerframe" allowfullscreen="true" src="https://NarrativeAV.cdn.spotlightr.com/watch/MjA2NTI3MQ==?float=none-25%" watch-type="" url-params="float=none-25%" frameborder="0" scrolling="no"> </iframe>
 #### Emotions & Definitions (According to Basic / Discrete Emotion Theory)
 
 There are a few theories of emotion that help organize different emotions and help us understand how they relate to each other. The most well-known of these theories is the discrete (or basic) theory of emotion. This was the theory used in the movie Inside Out. The basic premise is that emotions are separate, discrete things and that they are basic because they originate from having to deal with fundamental life tasks like running away from a predator (Ekman, 1999).
@@ -97,6 +99,7 @@ Disgust is an avoidance-motivated emotion. There is something that we don't want
 - offended
 - horrified
 
+<iframe allow="autoplay; encrypted-media" class="video-player-container spotlightr" data-playerid="NzE1Ng==" allowtransparency="true" style="width:100%; height:auto; aspect-ratio:16/9;" name="videoPlayerframe" allowfullscreen="true" src="https://NarrativeAV.cdn.spotlightr.com/watch/playlist/NzE1Ng==?aspect=1.78" watch-type="playlist/" url-params="aspect=1.78" frameborder="0" scrolling="no"> </iframe>
 #### Emotions (According to the Circumplex Emotion Theory)
 
 Although the basic theory of emotion makes some sense, others have argued that emotions are not discrete things. They don't have specific locations in the brain, they almost always co-occur with each other, and there are many blends of emotions. Reasons like these led psychologists to develop the Emotion Circumplex Model (Russell, 1980).
